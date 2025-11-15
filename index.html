@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Designer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor">
+        <div class="cursor-inner"></div>
+    </div>
+    <div class="cursor-trail"></div>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <nav class="nav">
+            <div class="logo">
+                <svg class="logo-svg" width="50" height="50" viewBox="0 0 50 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="25" cy="25" r="23" stroke="currentColor" stroke-width="2"/>
+                    <path d="M15 25L22 32L35 19" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>Portfolio</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#work" data-cursor="link">Work</a></li>
+                <li><a href="#about" data-cursor="link">About</a></li>
+                <li><a href="#contact" data-cursor="link">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="line">Creative</span>
+                    <span class="line">Designer</span>
+                    <span class="accent-line">& Developer</span>
+                </h1>
+                <p class="hero-subtitle">Crafting digital experiences that blend aesthetic excellence with functional innovation</p>
+                <button class="cta-button" data-cursor="button">
+                    <span>View My Work</span>
+                    <svg class="button-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="hero-visual">
+                <svg class="hero-shape" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:var(--primary);stop-opacity:1" />
+                            <stop offset="100%" style="stop-color:var(--accent);stop-opacity:1" />
+                        </linearGradient>
+                        <filter id="glow">
+                            <feGaussianBlur stdDeviation="4" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    <circle class="shape-circle-1" cx="200" cy="200" r="150" fill="url(#gradient1)" opacity="0.2"/>
+                    <circle class="shape-circle-2" cx="200" cy="200" r="100" stroke="var(--primary)" stroke-width="2" fill="none" filter="url(#glow)"/>
+                    <path class="shape-path" d="M200 100 L300 200 L200 300 L100 200 Z" fill="var(--accent)" opacity="0.3"/>
+                    <circle class="shape-dot" cx="200" cy="200" r="10" fill="var(--highlight)"/>
+                </svg>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <svg width="30" height="50" viewBox="0 0 30 50">
+                <rect x="5" y="5" width="20" height="35" rx="10" stroke="var(--text-secondary)" stroke-width="2" fill="none"/>
+                <circle class="scroll-dot" cx="15" cy="15" r="3" fill="var(--accent)"/>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Projects Section -->
+    <section id="work" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">01</span>
+                <span class="title-text">Selected Work</span>
+            </h2>
+
+            <div class="projects-grid" id="masonryGrid">
+                <!-- Project 1 -->
+                <article class="project-card" data-cursor="view" data-category="branding">
+                    <div class="project-image" data-lightbox-trigger data-title="Brand Identity System" data-category="Branding · Design System" data-img="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=1200&h=800&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=600&h=400&fit=crop" alt="Brand Identity" class="lazy-image" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="view-project">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Brand Identity System</h3>
+                        <p class="project-category">Branding · Design System</p>
+                        <div class="project-tags">
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Visual Design</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 (Tall) -->
+                <article class="project-card project-card-tall" data-cursor="view" data-category="web">
+                    <div class="project-image" data-lightbox-trigger data-title="E-Commerce Platform" data-category="Web Design · Development" data-img="https://images.unsplash.com/photo-1547658719-da2b51169166?w=1200&h=1600&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=600&h=900&fit=crop" alt="E-Commerce" class="lazy-image" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="view-project">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">E-Commerce Platform</h3>
+                        <p class="project-category">Web Design · Development</p>
+                        <div class="project-tags">
+                            <span class="tag">React</span>
+                            <span class="tag">Animation</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" data-cursor="view" data-category="mobile">
+                    <div class="project-image" data-lightbox-trigger data-title="Mobile App Design" data-category="Mobile · Interface" data-img="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=1200&h=800&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=600&h=400&fit=crop" alt="Mobile App" class="lazy-image" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="view-project">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Mobile App Design</h3>
+                        <p class="project-category">Mobile · Interface</p>
+                        <div class="project-tags">
+                            <span class="tag">iOS</span>
+                            <span class="tag">Prototyping</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 (Wide) -->
+                <article class="project-card project-card-wide" data-cursor="view" data-category="web">
+                    <div class="project-image" data-lightbox-trigger data-title="Dashboard Interface" data-category="SaaS · Analytics" data-img="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1600&h=800&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=400&fit=crop" alt="Dashboard" class="lazy-image" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="view-project">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Dashboard Interface</h3>
+                        <p class="project-category">SaaS · Analytics</p>
+                        <div class="project-tags">
+                            <span class="tag">Data Viz</span>
+                            <span class="tag">Dashboard</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card" data-cursor="view" data-category="branding">
+                    <div class="project-image" data-lightbox-trigger data-title="Logo Collection" data-category="Branding" data-img="https://images.unsplash.com/photo-1626785774625-ddcddc3445e9?w=1200&h=800&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1626785774625-ddcddc3445e9?w=600&h=400&fit=crop" alt="Logo Collection" class="lazy-image" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="view-project">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Logo Collection</h3>
+                        <p class="project-category">Branding</p>
+                        <div class="project-tags">
+                            <span class="tag">Logos</span>
+                            <span class="tag">Identity</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 6 (Tall) -->
+                <article class="project-card project-card-tall" data-cursor="view" data-category="web">
+                    <div class="project-image" data-lightbox-trigger data-title="Portfolio Website" data-category="Web Design" data-img="https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?w=1200&h=1600&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?w=600&h=900&fit=crop" alt="Portfolio" class="lazy-image" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="view-project">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Portfolio Website</h3>
+                        <p class="project-category">Web Design</p>
+                        <div class="project-tags">
+                            <span class="tag">Portfolio</span>
+                            <span class="tag">Interactive</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 7 -->
+                <article class="project-card" data-cursor="view" data-category="mobile">
+                    <div class="project-image" data-lightbox-trigger data-title="App Interface" data-category="Mobile Design" data-img="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&h=800&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=600&h=400&fit=crop" alt="App Interface" class="lazy-image" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="view-project">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">App Interface</h3>
+                        <p class="project-category">Mobile Design</p>
+                        <div class="project-tags">
+                            <span class="tag">UI</span>
+                            <span class="tag">Mobile</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 8 -->
+                <article class="project-card" data-cursor="view" data-category="branding">
+                    <div class="project-image" data-lightbox-trigger data-title="Corporate Identity" data-category="Branding" data-img="https://images.unsplash.com/photo-1609921212029-bb5a28e60960?w=1200&h=800&fit=crop">
+                        <img src="https://images.unsplash.com/photo-1609921212029-bb5a28e60960?w=600&h=400&fit=crop" alt="Corporate Identity" class="lazy-image" loading="lazy">
+                        <div class="project-overlay">
+                            <span class="view-project">View Project</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3 class="project-title">Corporate Identity</h3>
+                        <p class="project-category">Branding</p>
+                        <div class="project-tags">
+                            <span class="tag">Corporate</span>
+                            <span class="tag">Design</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">02</span>
+                <span class="title-text">About Me</span>
+            </h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">I'm a creative designer and developer passionate about creating visually stunning and functionally exceptional digital experiences.</p>
+                    <p>With expertise in UI/UX design, front-end development, and brand identity, I transform ideas into pixel-perfect realities that engage users and elevate brands.</p>
+                    <div class="skills">
+                        <div class="skill-item" data-cursor="skill">
+                            <span class="skill-name">Visual Design</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 95%"></div></div>
+                        </div>
+                        <div class="skill-item" data-cursor="skill">
+                            <span class="skill-name">Front-End Dev</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 90%"></div></div>
+                        </div>
+                        <div class="skill-item" data-cursor="skill">
+                            <span class="skill-name">UI/UX Design</span>
+                            <div class="skill-bar"><div class="skill-fill" style="width: 93%"></div></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <svg class="about-shape" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="about-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:var(--primary);stop-opacity:0.3" />
+                                <stop offset="100%" style="stop-color:var(--accent);stop-opacity:0.3" />
+                            </linearGradient>
+                        </defs>
+                        <rect width="300" height="400" fill="url(#about-grad)" rx="20"/>
+                        <circle cx="150" cy="150" r="80" stroke="var(--primary)" stroke-width="2" fill="none" opacity="0.5"/>
+                        <rect x="70" y="250" width="160" height="100" fill="var(--accent)" opacity="0.4" rx="10"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-number">03</span>
+                <span class="title-text">Get In Touch</span>
+            </h2>
+            <div class="contact-content">
+                <p class="contact-intro">Have a project in mind? Let's create something amazing together.</p>
+                <a href="mailto:hello@designer.com" class="email-link" data-cursor="link">hello@designer.com</a>
+                <div class="social-links">
+                    <a href="#" class="social-link" data-cursor="social" aria-label="Twitter">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" data-cursor="social" aria-label="Dribbble">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.5m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </a>
+                    <a href="#" class="social-link" data-cursor="social" aria-label="LinkedIn">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Creative Designer. All rights reserved.</p>
+            <p class="footer-tagline">Designed with passion, built with precision.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <button class="lightbox-prev" aria-label="Previous image">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+        </button>
+        <button class="lightbox-next" aria-label="Next image">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="Lightbox image" class="lightbox-image">
+            <div class="lightbox-info">
+                <h3 class="lightbox-title"></h3>
+                <p class="lightbox-category"></p>
+            </div>
+        </div>
+        <div class="lightbox-counter">
+            <span class="lightbox-current">1</span> / <span class="lightbox-total">8</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
